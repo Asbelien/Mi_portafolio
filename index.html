@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elienai | Desarrollador de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cursor personalizado -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Fondo animado -->
+  <div class="animated-bg">
+    <div class="grid-overlay"></div>
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+  </div>
+
+  <!-- Barra de progreso de scroll -->
+  <div class="scroll-progress"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">ELIENAI<span>.dev</span></a>
+      <nav class="nav-links">
+        <a href="#about">Perfil</a>
+        <a href="#skills">Stack</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <a href="#contact" class="btn-nav">Contrátame</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-grid"></div>
+
+    <div class="hero-container">
+      <div class="hero-main">
+        <p class="hero-tag">
+          <span class="pulse-dot"></span>
+          disponible para nuevas oportunidades
+        </p>
+        <h1>ELIENAI<span class="dot">.</span></h1>
+        
+        <div class="typing-text"></div>
+        
+        <p class="hero-role">DESARROLLADOR DE SOFTWARE — BACKEND / MOBILE</p>
+        <p class="hero-desc">
+          Estudiante de Diseño y Desarrollo de Software en TECSUP. Construyo sistemas
+          backend con microservicios, apps móviles nativas y soluciones multiplataforma,
+          con un enfoque práctico orientado a resultados.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">
+            <span class="btn-text">Ver proyectos</span>
+            <span class="btn-border"></span>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span class="btn-text">Contactar</span>
+            <span class="btn-border"></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Foto de perfil -->
+      <div class="hero-profile">
+        <div class="profile-image-container">
+          <img src="images/profile.jpeg" alt="Elienai - Desarrollador de Software" class="profile-image">
+          <div class="profile-glow"></div>
+          <div class="profile-badge">
+            <span>👋</span>
+            <small>¡Hola!</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ficha técnica con bordes animados -->
+    <div class="title-block">
+      <div class="tb-row tb-head">
+        <span class="animate-text">FICHA TÉCNICA</span>
+      </div>
+      <div class="tb-row"><span>NOMBRE</span><strong>Elienai</strong></div>
+      <div class="tb-row"><span>ESPECIALIDAD</span><strong>Backend · Mobile</strong></div>
+      <div class="tb-row"><span>INSTITUCIÓN</span><strong>TECSUP</strong></div>
+      <div class="tb-row"><span>UBICACIÓN</span><strong>Lima, PE</strong></div>
+      <div class="tb-row"><span>REV.</span><strong>2026.08</strong></div>
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-tag">// PERFIL</span>
+      <h2>Aprendiendo haciendo, construyendo con propósito</h2>
+    </div>
+    <div class="about-content">
+      <p>
+        Curso el 5to-6to ciclo de Diseño y Desarrollo de Software en TECSUP (Santa Anita, Lima).
+        Me especializo en desarrollo backend con microservicios (Spring Boot), aplicaciones
+        móviles nativas (Android/Kotlin, iOS/Swift) y multiplataforma (Flutter), además de
+        gestión de proyectos ágiles.
+      </p>
+      <p>
+        Disfruto resolver problemas reales con código: desde sistemas de citas médicas con
+        arquitectura de microservicios, hasta apps móviles completas con autenticación,
+        bases de datos locales y consumo de APIs.
+      </p>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-number">05+</span>
+          <span class="stat-label">Proyectos completos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">04</span>
+          <span class="stat-label">Plataformas dominadas</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">A2</span>
+          <span class="stat-label">Inglés técnico</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Habilidades -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <span class="section-tag">// STACK</span>
+      <h2>Stack tecnológico</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="card-index">A</span>
+        <h3>Backend & Microservicios</h3>
+        <ul>
+          <li>Spring Boot</li>
+          <li>Eureka / API Gateway</li>
+          <li>OpenFeign</li>
+          <li>Spring Security / JWT</li>
+          <li>Resilience4j / AOP</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <span class="card-index">B</span>
+        <h3>Desarrollo Móvil</h3>
+        <ul>
+          <li>Android — Kotlin, Jetpack Compose</li>
+          <li>Hilt / Room / Retrofit / Firebase</li>
+          <li>iOS — Swift, UIKit + SwiftUI</li>
+          <li>Core Data</li>
+          <li>Flutter / Dart</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <span class="card-index">C</span>
+        <h3>Bases de Datos</h3>
+        <ul>
+          <li>PostgreSQL / MySQL</li>
+          <li>SQLite</li>
+          <li>Room (Android)</li>
+          <li>Core Data (iOS)</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <span class="card-index">D</span>
+        <h3>Herramientas & Otros</h3>
+        <ul>
+          <li>Git / GitHub</li>
+          <li>AWS EC2</li>
+          <li>SonarQube / SonarLint</li>
+          <li>Python</li>
+          <li>Scrum / Gestión ágil</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-tag">// PROYECTOS</span>
+      <h2>Trabajo destacado</h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="images/viora-cover.jpg" alt="Viora App" loading="lazy">
+          <div class="project-overlay">
+            <span class="project-link">Ver proyecto →</span>
+          </div>
+        </div>
+        <div class="project-tag">ANDROID</div>
+        <h3>Viora</h3>
+        <p>App Android con Kotlin y Jetpack Compose. Autenticación con Firebase, persistencia local con Room y consumo de APIs con Retrofit.</p>
+        <div class="project-tech">
+          <span>Kotlin</span><span>Compose</span><span>Firebase</span><span>Room</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="images/tecstore-cover.jpg" alt="TecStore Manager" loading="lazy">
+          <div class="project-overlay">
+            <span class="project-link">Ver proyecto →</span>
+          </div>
+        </div>
+        <div class="project-tag">iOS</div>
+        <h3>TecStore Manager</h3>
+        <p>Aplicación híbrida UIKit + SwiftUI con Core Data. CRUD completo para gestión de productos, clientes, ventas y reportes.</p>
+        <div class="project-tech">
+          <span>Swift</span><span>SwiftUI</span><span>Core Data</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="images/hospital-cover.png" alt="Hospital Microservicios" loading="lazy">
+          <div class="project-overlay">
+            <span class="project-link">Ver proyecto →</span>
+          </div>
+        </div>
+        <div class="project-tag">BACKEND</div>
+        <h3>Hospital Microservicios</h3>
+        <p>Sistema de citas médicas basado en arquitectura de microservicios con Spring Boot: config server, service discovery y seguridad JWT.</p>
+        <div class="project-tech">
+          <span>Spring Boot</span><span>Eureka</span><span>JWT</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="images/digitalxpress-cover.jpg" alt="DigitalXpress" loading="lazy">
+          <div class="project-overlay">
+            <span class="project-link">Ver proyecto →</span>
+          </div>
+        </div>
+        <div class="project-tag">WEB</div>
+        <h3>DigitalXpress</h3>
+        <p>Plataforma web construida con PHP y PostgreSQL, enfocada en gestión de procesos de negocio con persistencia relacional.</p>
+        <div class="project-tech">
+          <span>PHP</span><span>PostgreSQL</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-tag">// CONTACTO</span>
+      <h2>¿Trabajamos juntos?</h2>
+    </div>
+    <div class="contact-content">
+      <p>Estoy buscando activamente oportunidades como desarrollador junior. Escríbeme y conversemos.</p>
+      <div class="contact-links">
+        <a href="mailto:tu-correo@ejemplo.com" class="btn-primary">
+          <span class="btn-text">Enviar correo</span>
+          <span class="btn-border"></span>
+        </a>
+        <a href="https://github.com/Asbelien" target="_blank" class="btn-secondary">
+          <span class="btn-text">GitHub</span>
+          <span class="btn-border"></span>
+        </a>
+        <a href="#" target="_blank" class="btn-secondary">
+          <span class="btn-text">LinkedIn</span>
+          <span class="btn-border"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>EA/01 — HOJA 01/01 — © 2026 Elienai. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
